@@ -23,7 +23,9 @@ Projek Asesmen Sumatif Akhir Semester (ASAS) Ganjil
 ## 2. Perancangan Sistem (Algoritma, Pseudocode, Flowchart & Use Case)
 
 ### A. Algoritma
-*(Akan diisi dengan minimal 10 langkah logis dan sistematis aplikasi)*[cite: 5, 7]
+
+![Ringkasan Algoritma Aplikasi Perpustakaan Mini](Code_Generated_Image%20(1).jfif)
+
 
 ### B. Pseudocode
 *(Akan diisi dengan rancangan pseudocode lengkap menggunakan struktur INPUT, OUTPUT, percabangan IF-ELSE, dan perulangan)*[cite: 7]
