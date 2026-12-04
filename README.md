@@ -37,8 +37,7 @@ Berikut adalah alur kerja sistem perpustakaan digital dari mulai hingga selesai[
 
 Diagram berikut menggambarkan interaksi antara aktor (**Anggota** dan **Staf Perpustakaan**) dengan seluruh fitur utama di dalam **Sistem Perpustakaan Sederhana**:
 
-![Use Case Diagram Sistem Perpustakaan](Diagram%20Tanpa%20Judul-Salinan%20dari%20Halaman-1.drawio_2.jpg)
-
+![Use Case Diagram Sistem Perpustakaan](usecaseperpusmini.png)
 ### Penjelasan Aktor & Use Case:
 1. **Anggota**
    * **Login/Masuk:** Akses masuk ke dalam sistem yang mencakup (`<<include>>`) fitur mencari buku, meminjam buku, dan mengembalikan buku.
