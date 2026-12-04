@@ -32,7 +32,7 @@ Projek Asesmen Sumatif Akhir Semester (ASAS) Ganjil
 #### Dokumentasi Gambar Pseudocode
 | Halaman 1 | Halaman 2 | Halaman 3 |
 | :---: | :---: | :---: |
-| ![Pseudocode Halaman 1](pseudocode_page-1.jpg) | ![Pseudocode Halaman 2](pseudocode_page-2.jpg) | ![Pseudocode Halaman 3](pseudocode_page-3.jpg) |
+| ![Pseudocode Halaman 1](Code_Generated_Image%20(2).jfif) | ![Pseudocode Halaman 2](Code_Generated_Image%20(3).jfif) | ![Pseudocode Halaman 3](Code_Generated_Image%20(4).jfif) |
 
 #### Kode Pseudocode Lengkap
 ```text
