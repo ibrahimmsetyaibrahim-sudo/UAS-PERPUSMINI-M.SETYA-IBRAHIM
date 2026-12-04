@@ -109,7 +109,7 @@ Berikut adalah panduan penggunaan setiap fitur beserta tangkapan layar saat prog
 
 5. **Hapus Data Buku (Menu 4)**  
    Pilih menu `4`, lalu masukkan nomor atau judul buku yang ingin dihapus. Buku hanya dapat dihapus jika berstatus `tersedia`.  
-   ![Output Hapus Data Buku](OUTPUT-HAPUS-DATA-DATA-BUKU.jpg.png)
+   ![Output Hapus Data Buku](OUTPUT-HAPUS-DATA-BUKU.png)
 
 6. **Peminjaman Buku (Menu 5)**  
    Pilih menu `5` dan masukkan nomor atau judul buku yang berstatus `tersedia`. Status buku akan otomatis berubah menjadi `dipinjam`.  
