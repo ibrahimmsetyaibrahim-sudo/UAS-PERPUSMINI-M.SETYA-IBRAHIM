@@ -28,8 +28,169 @@ Projek Asesmen Sumatif Akhir Semester (ASAS) Ganjil
 
 
 ### B. Pseudocode
-*(Akan diisi dengan rancangan pseudocode lengkap menggunakan struktur INPUT, OUTPUT, percabangan IF-ELSE, dan perulangan)*[cite: 7]
 
+#### Dokumentasi Gambar Pseudocode
+| Halaman 1 | Halaman 2 | Halaman 3 |
+| :---: | :---: | :---: |
+| ![Pseudocode Halaman 1](pseudocode_page-1.jpg) | ![Pseudocode Halaman 2](pseudocode_page-2.jpg) | ![Pseudocode Halaman 3](pseudocode_page-3.jpg) |
+
+#### Kode Pseudocode Lengkap
+```text
+PROGRAM Perpustakaan_Mini
+
+DEKLARASI:
+    judul_buku   : ARRAY OF STRING
+    penulis_buku : ARRAY OF STRING
+    status_buku  : ARRAY OF STRING
+    pilih        : STRING
+    cari         : STRING
+    judul        : STRING
+    penulis      : STRING
+    judul_baru   : STRING
+    penulis_baru : STRING
+    index, i     : INTEGER
+
+// 1. Fungsi Pencarian
+FUNGSI cari_buku(kata_kunci: STRING): INTEGER
+    FOR i <- 0 TO panjang(judul_buku) - 1 DO
+        IF kata_kunci == STRING(i + 1) OR kata_kunci == judul_buku[i] THEN
+            RETURN i
+        END IF
+    END FOR
+    RETURN -1
+END FUNGSI
+
+// 2. Prosedur Fitur Data Buku
+PROSEDUR tambah_buku()
+    IF panjang(judul_buku) >= 10 THEN
+        OUTPUT "Maaf, kapasitas buku sudah penuh (maksimal 10)."
+        RETURN
+    END IF
+    INPUT judul
+    INPUT penulis
+    TAMBAH judul KE judul_buku
+    TAMBAH penulis KE penulis_buku
+    TAMBAH "Tersedia" KE status_buku
+    OUTPUT "Buku berhasil ditambahkan!"
+END PROSEDUR
+
+PROSEDUR tampilkan_buku()
+    IF panjang(judul_buku) == 0 THEN
+        OUTPUT "Belum ada data buku."
+        RETURN
+    END IF
+    FOR i <- 0 TO panjang(judul_buku) - 1 DO
+        OUTPUT (i + 1), judul_buku[i], penulis_buku[i], status_buku[i]
+    END FOR
+END PROSEDUR
+
+PROSEDUR ubah_buku()
+    PANGGIL tampilkan_buku()
+    IF panjang(judul_buku) == 0 THEN
+        RETURN
+    END IF
+    INPUT cari
+    index <- cari_buku(cari)
+    IF index == -1 THEN
+        OUTPUT "Buku tidak ditemukan!"
+        RETURN
+    END IF
+    INPUT judul_baru
+    INPUT penulis_baru
+    judul_buku[index] <- judul_baru
+    penulis_buku[index] <- penulis_baru
+    OUTPUT "Data buku berhasil diubah!"
+END PROSEDUR
+
+PROSEDUR hapus_buku()
+    PANGGIL tampilkan_buku()
+    IF panjang(judul_buku) == 0 THEN
+        RETURN
+    END IF
+    INPUT cari
+    index <- cari_buku(cari)
+    IF index == -1 THEN
+        OUTPUT "Buku tidak ditemukan!"
+        RETURN
+    END IF
+    IF status_buku[index] == "Dipinjam" THEN
+        OUTPUT "Buku sedang dipinjam dan tidak dapat dihapus!"
+    ELSE
+        HAPUS elemen ke-index DARI judul_buku, penulis_buku, status_buku
+        OUTPUT "Data buku berhasil dihapus!"
+    END IF
+END PROSEDUR
+
+// 3. Prosedur Peminjaman, Pengembalian, dan Program Utama
+PROSEDUR pinjam_buku()
+    PANGGIL tampilkan_buku()
+    IF panjang(judul_buku) == 0 THEN
+        RETURN
+    END IF
+    INPUT cari
+    index <- cari_buku(cari)
+    IF index == -1 THEN
+        OUTPUT "Buku tidak ditemukan!"
+        RETURN
+    END IF
+    IF status_buku[index] == "Dipinjam" THEN
+        OUTPUT "Maaf, buku ini sedang dipinjam!"
+    ELSE
+        status_buku[index] <- "Dipinjam"
+        OUTPUT "Berhasil meminjam buku!"
+    END IF
+END PROSEDUR
+
+PROSEDUR kembalikan_buku()
+    PANGGIL tampilkan_buku()
+    IF panjang(judul_buku) == 0 THEN
+        RETURN
+    END IF
+    INPUT cari
+    index <- cari_buku(cari)
+    IF index == -1 THEN
+        OUTPUT "Buku tidak ditemukan!"
+        RETURN
+    END IF
+    IF status_buku[index] == "Tersedia" THEN
+        OUTPUT "Buku ini tidak sedang dipinjam!"
+    ELSE
+        status_buku[index] <- "Tersedia"
+        OUTPUT "Buku berhasil dikembalikan!"
+    END IF
+END PROSEDUR
+
+ALGORITMA UTAMA:
+WHILE TRUE DO
+    OUTPUT "=== MENU PERPUSTAKAAN MINI ==="
+    OUTPUT "1. Tambah Data Buku"
+    OUTPUT "2. Tampilkan Data Buku"
+    OUTPUT "3. Ubah Data Buku"
+    OUTPUT "4. Hapus Data Buku"
+    OUTPUT "5. Peminjaman Buku"
+    OUTPUT "6. Pengembalian Buku"
+    OUTPUT "0. Keluar"
+    INPUT pilih
+
+    IF pilih == "1" THEN
+        PANGGIL tambah_buku()
+    ELSE IF pilih == "2" THEN
+        PANGGIL tampilkan_buku()
+    ELSE IF pilih == "3" THEN
+        PANGGIL ubah_buku()
+    ELSE IF pilih == "4" THEN
+        PANGGIL hapus_buku()
+    ELSE IF pilih == "5" THEN
+        PANGGIL pinjam_buku()
+    ELSE IF pilih == "6" THEN
+        PANGGIL kembalikan_buku()
+    ELSE IF pilih == "0" THEN
+        OUTPUT "Terima kasih telah menggunakan aplikasi."
+        BREAK
+    ELSE
+        OUTPUT "Pilihan tidak valid!"
+    END IF
+END WHILE
 ### C. Flowchart Sistem
 Berikut adalah alur kerja sistem perpustakaan digital dari mulai hingga selesai[cite: 10]:
 
