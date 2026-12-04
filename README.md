@@ -1,5 +1,13 @@
 # UAS-PERPUSMINI-M.SETYA-IBRAHIM
 # Aplikasi Perpustakaan Mini (CarisBook)
+---
+## 👤 Identitas Siswa
+* **Nama:** M. Setya Ibrahim
+* **Nomor Absen:** 20
+* **Kelas:** X-PPLG
+* **Bahasa Pemrograman:** Python
+
+---
 
 Projek Asesmen Sumatif Akhir Semester (ASAS) Ganjil  
 **Konsentrasi Keahlian:** Rekayasa Perangkat Lunak (Fase E PPLG)  
