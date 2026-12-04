@@ -86,3 +86,35 @@ Berikut adalah rancangan antarmuka pengguna (UI) untuk setiap menu utama pada ap
 ## Source Code Program (`perpus.py`)
 
 Berikut adalah kode lengkap aplikasi **Perpustakaan Mini** yang dibuat menggunakan bahasa pemrograman **Python**:
+
+## Cara Menggunakan Fitur & Screenshot Aplikasi Berjalan
+
+Berikut adalah panduan penggunaan setiap fitur beserta tangkapan layar saat program dijalankan di terminal/console:
+
+1. **Menu Utama**  
+   Saat aplikasi dijalankan, sistem akan menampilkan pilihan menu utama dari `1` hingga `6`, serta `0` untuk keluar dari program.  
+   ![Output Menu Utama](OUTPUT-MENU-UTAMA.jpg.png)
+
+2. **Tambah Data Buku (Menu 1)**  
+   Pilih menu `1`, lalu masukkan **Judul Buku** dan **Nama Penulis**. Sistem akan otomatis menambahkan buku ke dalam daftar dengan status awal `tersedia`.  
+   ![Output Tambah Buku](OUTPUT-TAMBAH-BUKU.jpg.png)
+
+3. **Tampilkan Data Buku (Menu 2)**  
+   Pilih menu `2` untuk melihat seluruh daftar buku yang sudah tersimpan lengkap beserta nomor urut, judul, penulis, dan status terkininya.  
+   ![Output Tampilkan Data Buku](OUTPUT-DATA-DATA-BUKU.jpg.png)
+
+4. **Ubah Data Buku (Menu 3)**  
+   Pilih menu `3`, masukkan nomor atau judul buku yang ingin diperbarui, lalu ketik **Judul Baru** dan **Penulis Baru** (status buku tetap dipertahankan).  
+   ![Output Ubah Data Buku](OUTPUT-UBAH-DATA-BUKU.jpg.png)
+
+5. **Hapus Data Buku (Menu 4)**  
+   Pilih menu `4`, lalu masukkan nomor atau judul buku yang ingin dihapus. Buku hanya dapat dihapus jika berstatus `tersedia`.  
+   ![Output Hapus Data Buku](OUTPUT-HAPUS-DATA-DATA-BUKU.jpg.png)
+
+6. **Peminjaman Buku (Menu 5)**  
+   Pilih menu `5` dan masukkan nomor atau judul buku yang berstatus `tersedia`. Status buku akan otomatis berubah menjadi `dipinjam`.  
+   ![Output Peminjaman Buku](OUTPUT-PEMINJAMAN-BUKU.jpg.png)
+
+7. **Pengembalian Buku (Menu 6)**  
+   Pilih menu `6` dan masukkan nomor atau judul buku yang sedang berstatus `dipinjam`. Status buku akan kembali berubah menjadi `tersedia`.  
+   ![Output Pengembalian Buku](OUTPUT-PEMNGEMBALIAN-BUKU.jpg.png)
